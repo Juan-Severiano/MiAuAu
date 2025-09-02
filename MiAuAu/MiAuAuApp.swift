@@ -12,7 +12,11 @@ import SwiftData
 struct MiAuAuApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            Pet.self,
+            Medication.self,
+            Note.self,
+            Owner.self,
+            
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
